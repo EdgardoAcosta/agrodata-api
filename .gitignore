@@ -1,0 +1,57 @@
+# Logs
+logs
+*.log
+*.log.*
+
+# Environment variables
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# OS and Editor/IDE metadata
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Backup files
+*~
+*.swp
+*.swo
+*.bak
+
+# Misc
+*.tgz
+*.gz
+*.zip
+*.out
+
+# Build directories
+dist/
+out/
+coverage/
+tmp/
+coverage.html
+db/
+
+# Binaries
+go-deploy
+main
+*.sql
+*.sqlite
+
+*.env
+.env
+go.sum
+*.log
+*.pem
+coverage-*
+config.json
+config.yaml
+config.yml
