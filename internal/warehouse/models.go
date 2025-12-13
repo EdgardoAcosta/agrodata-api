@@ -6,6 +6,7 @@ import "time"
 type Inventory struct {
 	ID          uint      `gorm:"primaryKey" json:"id"`
 	ProductID   uint      `gorm:"index;not null" json:"productId"`
+	Barcode     string    `gorm:"size:100;index" json:"barcode"`
 	Quantity    int       `gorm:"not null;default:0" json:"quantity"`
 	Location    string    `gorm:"size:255" json:"location"`
 	LastCounted time.Time `gorm:"autoUpdateTime" json:"lastCounted"`
